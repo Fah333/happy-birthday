@@ -1,0 +1,174 @@
+.love-box{
+    text-align:center;
+    margin:40px;
+}
+
+.question-btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff8fab;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.question-btn:hover{
+    transform:scale(1.05);
+}
+
+.love-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.love-popup{
+    position:relative;
+    background:white;
+    width:360px;
+    min-height:460px;
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    animation:pop .35s;
+    transition:.35s;
+}
+
+.gif{
+    width:180px;
+    height:180px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.buttons{
+    margin-top:25px;
+}
+
+.buttons button{
+    margin:10px;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.25s;
+}
+
+.buttons button:hover{
+    transform:scale(1.08);
+}
+
+.yes{
+    background:#ff8fab;
+    color:white;
+}
+
+.no{
+    background:#ddd;
+}
+
+.close{
+    position:absolute;
+    top:12px;
+    right:15px;
+    background:none;
+    border:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.wish-text{
+    color:#ff5c8a;
+    margin:15px 0;
+}
+
+.cake{
+    font-size:80px;
+    animation:bounce .8s infinite alternate;
+}
+
+/* Popup โตขึ้น */
+
+.size-0{
+    transform:scale(1);
+}
+
+.size-1{
+    transform:scale(1.05);
+}
+
+.size-2{
+    transform:scale(1.1);
+}
+
+.size-3{
+    transform:scale(1.15);
+}
+
+.size-4{
+    transform:scale(1.2);
+}
+
+.size-5{
+    transform:scale(1.28);
+}
+
+.size-6{
+    transform:scale(1.35);
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes bounce{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-15px);
+    }
+}
+
+@media(max-width:600px){
+
+    .love-popup{
+        width:90%;
+        min-height:420px;
+        padding:20px;
+    }
+
+    .gif{
+        width:140px;
+        height:140px;
+    }
+
+    .buttons{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .buttons button{
+        width:80%;
+        margin:8px;
+    }
+
+    .cake{
+        font-size:60px;
+    }
+
+}

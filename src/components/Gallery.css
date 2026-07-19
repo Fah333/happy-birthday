@@ -1,0 +1,207 @@
+.gallery{
+
+  text-align:center;
+
+  padding:40px 20px;
+
+}
+
+
+.gallery h1{
+
+  color:white;
+
+  font-size:40px;
+
+  margin-bottom:30px;
+
+}
+
+
+
+.gallery-grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(4,1fr);
+
+  gap:20px;
+
+}
+
+
+
+.photo{
+
+  overflow:hidden;
+
+  border-radius:20px;
+
+  cursor:pointer;
+
+}
+
+
+
+.photo img{
+
+  width:100%;
+
+  height:250px;
+
+  object-fit:cover;
+
+  transition:.5s;
+
+}
+
+
+
+.photo:hover img{
+
+  transform:scale(1.1);
+
+}
+
+
+
+/* มือถือ */
+
+@media(max-width:600px){
+
+
+  .gallery-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+  }
+
+
+  .photo img{
+
+    height:160px;
+
+  }
+
+
+}
+
+.photo{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.photo:hover{
+    transform:translateY(-8px);
+}
+
+.photo img{
+    width:100%;
+    border-radius:15px;
+}
+
+.photo-date{
+    margin-top:10px;
+    font-size:15px;
+    color:#777;
+}
+
+.gallery-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.gallery-popup{
+    position:relative;
+    width:90%;
+    max-width:650px;
+    background:#fff;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    animation:popup .35s;
+}
+
+.popup-image{
+    width:100%;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.popup-date{
+    color:#888;
+    margin:10px 0;
+}
+
+.popup-story{
+    line-height:1.8;
+    font-size:17px;
+}
+
+.close-btn{
+    position:absolute;
+    right:15px;
+    top:15px;
+    border:none;
+    background:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+@keyframes popup{
+
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .gallery-popup{
+        width:95%;
+        padding:20px;
+    }
+
+    .popup-story{
+        font-size:15px;
+    }
+
+}
+
+.popup-images{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+    margin:20px 0;
+
+}
+
+.popup-gallery-image{
+
+    width:180px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.popup-gallery-image:hover{
+
+    transform:scale(1.05);
+
+}
+

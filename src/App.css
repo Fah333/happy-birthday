@@ -1,0 +1,17 @@
+.birthday-text {
+  font-size: 70px;
+  font-weight: bold;
+  color: pink;
+  text-align: center;
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px pink;
+  }
+
+  to {
+    text-shadow: 0 0 30px hotpink;
+  }
+}
